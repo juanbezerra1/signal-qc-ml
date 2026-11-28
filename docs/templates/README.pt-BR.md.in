@@ -229,8 +229,10 @@ cinco, que é a cara de quando ela funciona:
   participantes em cada dobra antes da versão 1.8 (comparei a 1.7.0 e a 1.7.2 com a 1.8.0, a 1.9.0 e a 1.9.1), por isso o
   `pyproject.toml` pede a 1.8 ou mais nova. Os arquivos de `results/` registram as versões que os fizeram (scikit-learn
   1.9.1); os testes que refazem uma linha deles passam com a 1.8.0 e com a 1.9.1.
-* **Não rodei:** o job do Windows e o GitHub Actions (o workflow está escrito; a primeira rodada é deles), e uma
-  publicação no PyPI (não há: instale a partir da pasta).
+* **O que rodou onde.** O workflow rodou no GitHub pela primeira vez em 27 de novembro de 2026. O job do Windows (Python
+  3.13) falhou no começo, porque o teste do README comparava um caminho escrito com barra invertida com a barra normal do
+  README; o teste foi corrigido (o programa estava certo) e todos os jobs passam agora, o do Windows inclusive. Não usei o
+  programa à mão no Windows, e não há publicação no PyPI (instale a partir da pasta).
 
 ## Como é conferido
 
