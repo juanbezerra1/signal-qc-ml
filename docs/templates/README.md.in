@@ -225,8 +225,10 @@ gives the target away. The evaluation stops if it finds an error. The same audit
   each fold before version 1.8 (I compared 1.7.0 and 1.7.2 with 1.8.0, 1.9.0 and 1.9.1), so `pyproject.toml` asks for 1.8
   or later. The files in `results/` record the versions that made them (scikit-learn 1.9.1); the tests that make a row of
   them again pass with 1.8.0 and with 1.9.1.
-* **Not run by me:** the Windows job and GitHub Actions (the workflow is written; the first run is theirs), and a release to
-  PyPI (there is none: install from the folder).
+* **What ran where.** The workflow ran on GitHub for the first time on 27 November 2026. Its Windows job (Python 3.13)
+  failed at first, because the test of the README compared a path written with a backslash with the README's slash; the
+  test is fixed (the program was right) and every job passes now, the Windows one included. I have not used the program
+  by hand on Windows, and there is no release on PyPI (install from the folder).
 
 ## How it is checked
 
